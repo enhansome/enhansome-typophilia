@@ -19,7 +19,7 @@
             "open_issues": 211,
             "owner": "JetBrains",
             "repo": "JetBrainsMono",
-            "stars": 13216,
+            "stars": 13221,
             "topics": [
               "coding-font",
               "font",
@@ -47,7 +47,7 @@
             "open_issues": 13,
             "owner": "iaolo",
             "repo": "iA-Fonts",
-            "stars": 4208,
+            "stars": 4209,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -68,7 +68,7 @@
             "open_issues": 3,
             "owner": "calcom",
             "repo": "sans",
-            "stars": 1762,
+            "stars": 1765,
             "topics": [
               "cal-sans",
               "design",
@@ -221,7 +221,7 @@
             "language": "Python",
             "license": "OFL-1.1",
             "last_commit": "2026-11-16T09:48:58Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "balsamiq",
             "repo": "balsamiqsans",
             "stars": 43,
@@ -272,7 +272,7 @@
             "open_issues": 22,
             "owner": "tokotype",
             "repo": "PlusJakartaSans",
-            "stars": 1139,
+            "stars": 1142,
             "topics": [
               "font",
               "ofl",
@@ -352,7 +352,7 @@
             "open_issues": 86,
             "owner": "IBM",
             "repo": "plex",
-            "stars": 11809,
+            "stars": 11812,
             "topics": [
               "design",
               "font",
@@ -377,7 +377,7 @@
             "open_issues": 0,
             "owner": "mozilla",
             "repo": "Fira",
-            "stars": 5128,
+            "stars": 5127,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -456,7 +456,7 @@
             "open_issues": 4,
             "owner": "RandomMaerks",
             "repo": "Overused-Grotesk",
-            "stars": 833,
+            "stars": 834,
             "topics": [
               "font",
               "grotesk",
@@ -539,7 +539,7 @@
             "open_issues": 1,
             "owner": "ivodolenc",
             "repo": "aspekta",
-            "stars": 568,
+            "stars": 569,
             "topics": [
               "aspekta",
               "collection",
@@ -569,7 +569,7 @@
             "open_issues": 1,
             "owner": "ivodolenc",
             "repo": "aspekta",
-            "stars": 568,
+            "stars": 569,
             "topics": [
               "aspekta",
               "collection",
@@ -626,7 +626,7 @@
             "open_issues": 6,
             "owner": "wanteddev",
             "repo": "wanted-sans",
-            "stars": 373,
+            "stars": 371,
             "topics": [
               "font",
               "fonts",
@@ -964,7 +964,7 @@
             "open_issues": 38,
             "owner": "IdreesInc",
             "repo": "Monocraft",
-            "stars": 11496,
+            "stars": 11498,
             "topics": [
               "font",
               "fonts",
@@ -992,7 +992,7 @@
             "open_issues": 14,
             "owner": "intel",
             "repo": "intel-one-mono",
-            "stars": 11005,
+            "stars": 11028,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -1013,7 +1013,7 @@
             "open_issues": 14,
             "owner": "0xType",
             "repo": "0xProto",
-            "stars": 2981,
+            "stars": 2982,
             "topics": [
               "design",
               "font",
@@ -1082,7 +1082,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:01:53.885Z",
+    "last_updated": "2026-11-29T00:41:42.860Z",
     "original_repository_info": {
       "archived": false,
       "description": "💝 Trivia about typefaces. ",
