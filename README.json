@@ -19,7 +19,7 @@
             "open_issues": 211,
             "owner": "JetBrains",
             "repo": "JetBrainsMono",
-            "stars": 13221,
+            "stars": 13226,
             "topics": [
               "coding-font",
               "font",
@@ -47,7 +47,7 @@
             "open_issues": 13,
             "owner": "iaolo",
             "repo": "iA-Fonts",
-            "stars": 4209,
+            "stars": 4210,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -68,7 +68,7 @@
             "open_issues": 3,
             "owner": "calcom",
             "repo": "sans",
-            "stars": 1765,
+            "stars": 1769,
             "topics": [
               "cal-sans",
               "design",
@@ -319,7 +319,7 @@
             "open_issues": 7,
             "owner": "sora-xor",
             "repo": "sora-font",
-            "stars": 188,
+            "stars": 189,
             "topics": [
               "font",
               "fonts",
@@ -352,7 +352,7 @@
             "open_issues": 86,
             "owner": "IBM",
             "repo": "plex",
-            "stars": 11812,
+            "stars": 11811,
             "topics": [
               "design",
               "font",
@@ -456,7 +456,7 @@
             "open_issues": 4,
             "owner": "RandomMaerks",
             "repo": "Overused-Grotesk",
-            "stars": 834,
+            "stars": 836,
             "topics": [
               "font",
               "grotesk",
@@ -487,7 +487,7 @@
             "open_issues": 13,
             "owner": "marcologous",
             "repo": "Open-Sauce-Fonts",
-            "stars": 709,
+            "stars": 710,
             "topics": [
               "alfredo-marco-pradil",
               "fonts",
@@ -626,7 +626,7 @@
             "open_issues": 6,
             "owner": "wanteddev",
             "repo": "wanted-sans",
-            "stars": 371,
+            "stars": 372,
             "topics": [
               "font",
               "fonts",
@@ -964,7 +964,7 @@
             "open_issues": 38,
             "owner": "IdreesInc",
             "repo": "Monocraft",
-            "stars": 11498,
+            "stars": 11515,
             "topics": [
               "font",
               "fonts",
@@ -992,7 +992,7 @@
             "open_issues": 14,
             "owner": "intel",
             "repo": "intel-one-mono",
-            "stars": 11028,
+            "stars": 11071,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -1039,7 +1039,7 @@
             "open_issues": 20,
             "owner": "IdreesInc",
             "repo": "Miracode",
-            "stars": 1409,
+            "stars": 1413,
             "topics": [
               "font",
               "fonts",
@@ -1066,7 +1066,7 @@
             "open_issues": 19,
             "owner": "blobject",
             "repo": "agave",
-            "stars": 1095,
+            "stars": 1125,
             "topics": [
               "font",
               "monospace",
@@ -1082,7 +1082,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:41:42.860Z",
+    "last_updated": "2026-11-30T01:26:56.759Z",
     "original_repository_info": {
       "archived": false,
       "description": "💝 Trivia about typefaces. ",
