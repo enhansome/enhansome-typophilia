@@ -306,7 +306,7 @@ The common typeface classifications are:
 1. **Bitstream Vera** - donated by Matthew Carter, clones of Arial and Charter
 2. **DejaVu fonts** - derived from Bitstream Vera (sans-serif) and Bitstream Charter (serif).
 3. **GNU FreeFont** - Based on URW++ Nimbus, similar to Times, Helvetica and Courier.
-4. **Liberation Fonts** - metrically compatible with Arial, Arial Narrow, Times New Roman and Courier New [link](https://github.com/liberationfonts/liberation-fonts) ⭐ 608 | 🐛 50 | 🌐 Makefile | 📅 2022-12-02
+4. **Liberation Fonts** - metrically compatible with Arial, Arial Narrow, Times New Roman and Courier New [link](https://github.com/liberationfonts/liberation-fonts) ⭐ 609 | 🐛 50 | 🌐 Makefile | 📅 2022-12-02
 5. **Linux Libertine** - similar to Times and Optima
 6. **Nimbus Core** - URW++ clones of Courier, Helvetica and Times
 7. **PT Fonts** - by ParaType for the project "Public Types of Russian Federation"
@@ -353,14 +353,14 @@ The common typeface classifications are:
 
 ## Custom Corporate Fonts
 
-1. [JetBrains Mono](https://www.jetbrains.com/lp/mono/) on [GitHub](https://github.com/JetBrains/JetBrainsMono) ⭐ 13,226 | 🐛 211 | 🌐 Shell | 📅 2025-01-31
-2. [iA-Fonts](https://ia.net/topics/a-typographic-christmas) on [GitHub](https://github.com/iaolo/iA-Fonts) ⭐ 4,210 | 🐛 13 | 📅 2026-10-02
-3. [Cal Sans](https://github.com/calcom/font) ⭐ 1,769 | 🐛 3 | 🌐 Python | 📅 2026-11-20 used by cal.com
+1. [JetBrains Mono](https://www.jetbrains.com/lp/mono/) on [GitHub](https://github.com/JetBrains/JetBrainsMono) ⭐ 13,227 | 🐛 211 | 🌐 Shell | 📅 2025-01-31
+2. [iA-Fonts](https://ia.net/topics/a-typographic-christmas) on [GitHub](https://github.com/iaolo/iA-Fonts) ⭐ 4,211 | 🐛 13 | 📅 2026-10-02
+3. [Cal Sans](https://github.com/calcom/font) ⭐ 1,771 | 🐛 3 | 🌐 Python | 📅 2026-11-20 used by cal.com
 4. Apple's [San Francisco](https://developer.apple.com/fonts/) on [GitHub](https://github.com/AppleDesignResources/SanFranciscoFont) ⭐ 1,085 | 🐛 7 | 📅 2017-03-01
-5. [Red Hat fonts](https://www.redhat.com/en/about/brand/standards/typography) on [GitHub](https://github.com/RedHatOfficial/RedHatFont) ⭐ 628 | 🐛 35 | 🌐 HTML | 📅 2026-04-28 by [MCKL](https://mckltype.com/red-hat)
+5. [Red Hat fonts](https://www.redhat.com/en/about/brand/standards/typography) on [GitHub](https://github.com/RedHatOfficial/RedHatFont) ⭐ 629 | 🐛 35 | 🌐 HTML | 📅 2026-04-28 by [MCKL](https://mckltype.com/red-hat)
 6. [Reddit Sans](https://github.com/reddit/redditsans) ⭐ 469 | 🐛 5 | 🌐 Pug | 📅 2025-06-09
 7. [Twilio Sans Mono](https://github.com/twilio/twilio-sans-mono) ⚠️ Archived by Sharp Type
-8. Intel's [Clear Sans](https://github.com/intel/clear-sans) ⚠️ Archived & [One Mono](https://github.com/intel/intel-one-mono) ⭐ 11,071 | 🐛 14 | 📅 2026-11-04
+8. Intel's [Clear Sans](https://github.com/intel/clear-sans) ⚠️ Archived & [One Mono](https://github.com/intel/intel-one-mono) ⭐ 11,113 | 🐛 14 | 📅 2026-11-04
 9. [HackerNoon Font](https://github.com/hackernoon/font) ⭐ 66 | 🐛 2 | 📅 2022-08-31
 10. [Balsamiq Sans Font](https://balsamiq.com/givingback/opensource/font/) on [GitHub](https://github.com/balsamiq/balsamiqsans) ⭐ 43 | 🐛 1 | 🌐 Python | 📅 2026-11-16
 11. [Airbnb Cereal](https://airbnb.design/cereal/) by Dalton Maag on [GitHub](https://github.com/iyadh/cereal-airbnb-font) ⭐ 8 | 🐛 0 | 📅 2019-02-25
@@ -415,7 +415,7 @@ The common typeface classifications are:
 
 ## Notable Free Fonts
 
-1. [IBM Plex](https://www.ibm.com/plex/) on [GitHub](https://github.com/IBM/plex) ⭐ 11,811 | 🐛 86 | 🌐 CSS | 📅 2026-11-24
+1. [IBM Plex](https://www.ibm.com/plex/) on [GitHub](https://github.com/IBM/plex) ⭐ 11,815 | 🐛 87 | 🌐 CSS | 📅 2026-11-24
 2. Mozilla's [Fira Type Family](https://mozilla.github.io/Fira/) on [GitHub](https://github.com/mozilla/Fira) ⚠️ Archived
 3. [London Underground Dot-Matrix Typeface](https://github.com/petykowski/London-Underground-Dot-Matrix-Typeface) ⭐ 1,613 | 🐛 5 | 📅 2025-08-14
 4. Adobe's Source Type Family on [GitHub](https://github.com/adobe-fonts)
@@ -437,14 +437,14 @@ The common typeface classifications are:
 
 ## Fonts on GitHub (Excluding Google Fonts)
 
-1. [Open Runde](https://github.com/lauridskern/open-runde) ⭐ 1,612 | 🐛 12 | 📅 2026-07-25 rounded variant of Inter.
-2. [Overused Grotesk](https://github.com/RandomMaerks/Overused-Grotesk) ⭐ 836 | 🐛 4 | 🌐 Python | 📅 2026-10-26 - classic neo-grotesk Swiss design
+1. [Open Runde](https://github.com/lauridskern/open-runde) ⭐ 1,615 | 🐛 12 | 📅 2026-07-25 rounded variant of Inter.
+2. [Overused Grotesk](https://github.com/RandomMaerks/Overused-Grotesk) ⭐ 837 | 🐛 4 | 🌐 Python | 📅 2026-10-26 - classic neo-grotesk Swiss design
 3. [Open Sauce Fonts](https://github.com/marcologous/Open-Sauce-Fonts) ⭐ 710 | 🐛 13 | 🌐 HTML | 📅 2026-05-11 Creative Sauce's internal type super family.
 4. [Optician Sans](https://github.com/anewtypeofinterference/Optician-Sans) ⭐ 708 | 🐛 7 | 📅 2021-12-19 Typeface based on the historical eye charts and optotypes used by opticians world wide.
-5. [Aspekta](https://github.com/ivodolenc/aspekta) ⭐ 569 | 🐛 1 | 🌐 CSS | 📅 2025-05-09 - modern sans-serif collection
-6. [Aspekta](https://github.com/ivodolenc/aspekta) ⭐ 569 | 🐛 1 | 🌐 CSS | 📅 2025-05-09 - modern sans-serif collection
+5. [Aspekta](https://github.com/ivodolenc/aspekta) ⭐ 571 | 🐛 1 | 🌐 CSS | 📅 2025-05-09 - modern sans-serif collection
+6. [Aspekta](https://github.com/ivodolenc/aspekta) ⭐ 571 | 🐛 1 | 🌐 CSS | 📅 2025-05-09 - modern sans-serif collection
 7. [Young Serif](https://github.com/noirblancrouge/YoungSerif) ⭐ 484 | 🐛 0 | 🌐 Python | 📅 2026-05-19 a heavy weight old style serif typeface
-8. [Wanted Sans](https://github.com/wanteddev/wanted-sans) ⭐ 372 | 🐛 6 | 🌐 CSS | 📅 2024-05-27 Geometric with a heart, Humanist with a soul
+8. [Wanted Sans](https://github.com/wanteddev/wanted-sans) ⭐ 373 | 🐛 6 | 🌐 CSS | 📅 2024-05-27 Geometric with a heart, Humanist with a soul
 9. [basement grotesque](https://github.com/basementstudio/basement-grotesque) ⭐ 338 | 🐛 17 | 🌐 TypeScript | 📅 2023-03-06
 10. [Outfit Fonts](https://github.com/Outfitio/Outfit-Fonts) ⚠️ Archived - geometric sans
 11. [Techna Sans](https://github.com/carlstype/techna-sans) ⭐ 254 | 🐛 5 | 📅 2019-08-19 Sharp, geometric typeface
@@ -460,11 +460,11 @@ The common typeface classifications are:
 
 ## Popular Fonts for Coding
 
-1. [Monocraft](https://github.com/IdreesInc/Monocraft) ⭐ 11,515 | 🐛 38 | 🌐 Python | 📅 2026-05-27 - Minecraft typeface
-2. [Intel One Mono](https://github.com/intel/intel-one-mono) ⭐ 11,071 | 🐛 14 | 📅 2026-11-04
-3. [0xProto](https://github.com/0xType/0xProto) ⭐ 2,982 | 🐛 14 | 🌐 Python | 📅 2026-03-21
-4. [Miracode](https://github.com/IdreesInc/Miracode) ⭐ 1,413 | 🐛 20 | 🌐 Python | 📅 2025-08-05 Sharper Monocraft
-5. [Agave](https://github.com/blobject/agave) ⭐ 1,125 | 🐛 19 | 🌐 Tcl | 📅 2026-09-15
+1. [Monocraft](https://github.com/IdreesInc/Monocraft) ⭐ 11,522 | 🐛 38 | 🌐 Python | 📅 2026-05-27 - Minecraft typeface
+2. [Intel One Mono](https://github.com/intel/intel-one-mono) ⭐ 11,113 | 🐛 14 | 📅 2026-11-04
+3. [0xProto](https://github.com/0xType/0xProto) ⭐ 2,988 | 🐛 14 | 🌐 Python | 📅 2026-03-21
+4. [Miracode](https://github.com/IdreesInc/Miracode) ⭐ 1,414 | 🐛 20 | 🌐 Python | 📅 2025-08-05 Sharper Monocraft
+5. [Agave](https://github.com/blobject/agave) ⭐ 1,130 | 🐛 19 | 🌐 Tcl | 📅 2026-09-15
 6. [Iosevka](https://typeof.net/Iosevka/)
 7. [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
 8. [Monaspace](https://monaspace.githubnext.com/)
@@ -494,7 +494,7 @@ The common typeface classifications are:
 
 ## Font Aggregators
 
-1. [Google Fonts](https://fonts.google.com/) font files on [GitHub](https://github.com/google/fonts/tree/main/ofl) ⭐ 20,825 | 🐛 1,532 | 🌐 HTML | 📅 2026-11-30
+1. [Google Fonts](https://fonts.google.com/) font files on [GitHub](https://github.com/google/fonts/tree/main/ofl) ⭐ 20,827 | 🐛 1,549 | 🌐 HTML | 📅 2026-12-01
 2. [Fontsource](https://fontsource.org/) 1695 families. NPM packages.
 3. [Online Web Fonts](https://www.onlinewebfonts.com/fonts) - font files from websites
 4. [Font Meme](https://fontmeme.com/) - Discover fonts used in popular culture.
@@ -664,4 +664,4 @@ Source: *Thinking with Type* by Ellen Lupton
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
