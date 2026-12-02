@@ -19,7 +19,7 @@
             "open_issues": 211,
             "owner": "JetBrains",
             "repo": "JetBrainsMono",
-            "stars": 13227,
+            "stars": 13233,
             "topics": [
               "coding-font",
               "font",
@@ -47,7 +47,7 @@
             "open_issues": 13,
             "owner": "iaolo",
             "repo": "iA-Fonts",
-            "stars": 4211,
+            "stars": 4212,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -68,7 +68,7 @@
             "open_issues": 3,
             "owner": "calcom",
             "repo": "sans",
-            "stars": 1771,
+            "stars": 1774,
             "topics": [
               "cal-sans",
               "design",
@@ -272,7 +272,7 @@
             "open_issues": 22,
             "owner": "tokotype",
             "repo": "PlusJakartaSans",
-            "stars": 1142,
+            "stars": 1143,
             "topics": [
               "font",
               "ofl",
@@ -319,7 +319,7 @@
             "open_issues": 7,
             "owner": "sora-xor",
             "repo": "sora-font",
-            "stars": 189,
+            "stars": 190,
             "topics": [
               "font",
               "fonts",
@@ -349,10 +349,10 @@
             "language": "CSS",
             "license": "OFL-1.1",
             "last_commit": "2026-11-24T13:11:29Z",
-            "open_issues": 87,
+            "open_issues": 88,
             "owner": "IBM",
             "repo": "plex",
-            "stars": 11815,
+            "stars": 11818,
             "topics": [
               "design",
               "font",
@@ -431,7 +431,7 @@
             "open_issues": 12,
             "owner": "lauridskern",
             "repo": "open-runde",
-            "stars": 1615,
+            "stars": 1616,
             "topics": [
               "design",
               "font",
@@ -487,7 +487,7 @@
             "open_issues": 13,
             "owner": "marcologous",
             "repo": "Open-Sauce-Fonts",
-            "stars": 710,
+            "stars": 711,
             "topics": [
               "alfredo-marco-pradil",
               "fonts",
@@ -599,7 +599,7 @@
             "open_issues": 0,
             "owner": "noirblancrouge",
             "repo": "YoungSerif",
-            "stars": 484,
+            "stars": 486,
             "topics": [
               "font",
               "fonts",
@@ -754,7 +754,7 @@
             "open_issues": 0,
             "owner": "noirblancrouge",
             "repo": "Formera",
-            "stars": 185,
+            "stars": 186,
             "topics": [
               "font",
               "fonts",
@@ -964,7 +964,7 @@
             "open_issues": 38,
             "owner": "IdreesInc",
             "repo": "Monocraft",
-            "stars": 11522,
+            "stars": 11529,
             "topics": [
               "font",
               "fonts",
@@ -992,7 +992,7 @@
             "open_issues": 14,
             "owner": "intel",
             "repo": "intel-one-mono",
-            "stars": 11113,
+            "stars": 11420,
             "topics": []
           },
           "first_seen": "2026-08-29T02:17:18.849Z"
@@ -1013,7 +1013,7 @@
             "open_issues": 14,
             "owner": "0xType",
             "repo": "0xProto",
-            "stars": 2988,
+            "stars": 2990,
             "topics": [
               "design",
               "font",
@@ -1039,7 +1039,7 @@
             "open_issues": 20,
             "owner": "IdreesInc",
             "repo": "Miracode",
-            "stars": 1414,
+            "stars": 1415,
             "topics": [
               "font",
               "fonts",
@@ -1066,7 +1066,7 @@
             "open_issues": 19,
             "owner": "blobject",
             "repo": "agave",
-            "stars": 1130,
+            "stars": 1131,
             "topics": [
               "font",
               "monospace",
@@ -1082,7 +1082,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:59:24.964Z",
+    "last_updated": "2026-12-02T15:40:03.183Z",
     "original_repository_info": {
       "archived": false,
       "description": "💝 Trivia about typefaces. ",
